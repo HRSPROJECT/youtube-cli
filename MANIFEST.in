@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include CONTRIBUTING.md
+include SECURITY.md
+include requirements.txt
+include save_geometry.lua
+include client_secrets.json.example

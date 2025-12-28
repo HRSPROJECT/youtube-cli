@@ -1,0 +1,11 @@
+#!/bin/bash
+# YouTube CLI Launcher
+# This script allows you to run 'youtube' from anywhere
+
+# Get the directory where this script is located
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+
+# Activate virtual environment and run the CLI
+cd "$SCRIPT_DIR"
+source venv/bin/activate
+python yt_cli.py "$@"
