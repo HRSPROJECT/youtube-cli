@@ -18,7 +18,7 @@ setup(
     description="A powerful command-line interface for YouTube with search, playback, comments, and more",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/youtube-cli",
+    url="https://github.com/HRSPROJECT/youtube-cli",
     packages=find_packages(),
     py_modules=[
         'yt_cli',

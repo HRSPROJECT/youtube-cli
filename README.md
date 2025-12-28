@@ -37,7 +37,7 @@ pip install youtube-cli
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/youtube-cli.git
+git clone https://github.com/HRSPROJECT/youtube-cli.git
 cd youtube-cli
 
 # Install
@@ -206,7 +206,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 ### Development Setup
 
 ```bash
-git clone https://github.com/yourusername/youtube-cli.git
+git clone https://github.com/HRSPROJECT/youtube-cli.git
 cd youtube-cli
 python3 -m venv venv
 source venv/bin/activate
@@ -233,9 +233,9 @@ This project is not affiliated with, endorsed by, or connected to YouTube or Goo
 
 ## Support
 
-- 🐛 [Report a bug](https://github.com/yourusername/youtube-cli/issues)
-- 💡 [Request a feature](https://github.com/yourusername/youtube-cli/issues)
-- 📖 [Read the docs](https://github.com/yourusername/youtube-cli/wiki)
+- 🐛 [Report a bug](https://github.com/HRSPROJECT/youtube-cli/issues)
+- 💡 [Request a feature](https://github.com/HRSPROJECT/youtube-cli/issues)
+- 📖 [Read the docs](https://github.com/HRSPROJECT/youtube-cli/wiki)
 
 ---
 
